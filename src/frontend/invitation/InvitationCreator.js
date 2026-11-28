@@ -393,8 +393,6 @@ function InvitationCreator({
     }));
   };
 
-  const occasionTitle = config.title;
-
   const formatDate = (date) => {
     if (!date) return "Event Date";
 
@@ -408,7 +406,6 @@ function InvitationCreator({
   const inputClass =
     "w-full border border-[#ddd2c3] bg-white px-4 py-3 rounded-xl outline-none focus:border-[#b89a76] transition";
 
-  const fieldValue = (key, fallback = "") => details[key] || fallback;
 
   return (
     <div className="min-h-screen bg-[#f6f1e9] text-[#41352c]">
